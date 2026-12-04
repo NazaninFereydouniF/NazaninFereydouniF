@@ -1,8 +1,7 @@
 <h1 align="center">Welcome to my GitHub page👩🏻‍💻</h1>
-<p align="center">♾️👧🏻💻🎮🧮♾️</p>
 <p align="center">
-  🎓 MSc in Cognitive Science | 🧠 Specialized in Neuroscience<br/>
-  Exploring human decision-making through Game Theory 🎮 to bridge human intelligence with AI & Machine Learning models 🤖
+  🎓 MSc in Cognitive Science 👧🏻 | 🧠 Specialized in Neuroscience 💻 <br/>
+  🧮 Exploring human decision-making through Game Theory 🎮 to bridge human intelligence with AI & Machine Learning models 🤖
 </p>
 
 <br/>
@@ -52,7 +51,8 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/NazaninFereydouniF/NazaninFereydouniF/main/Gemini_Generated_Image_r6w7phr6w7phr6w71.jpg"
-       alt="Mind map showing the interconnection of AI and human decision-making: on the left, AI systems with branches for Artificial Intelligence, Machine Learning, Deep Learning, and Reinforcement Learning; on the right, human decision-making systems with branches for cognitive processes, experience and intuitive grasp, ethical and value frameworks, and strategic direction and motivation; linked by human learning & AI adaptation and shared goal definition & iteration."/>
+       alt="Mind map showing the interconnection of AI and human decision-making: on the left, AI systems with branches for Artificial Intelligence, Machine Learning, Deep Learning, and Reinforcement Learning; on the right, human decision-making systems with branches for cognitive processes, experience and intuitive grasp, ethical and value frameworks, and strategic direction and motivation; linked by human learning & AI adaptation and shared goal definition & iteration."
+    width="600" />
 </p>
 
 <br/>
@@ -91,24 +91,15 @@
 
 <h2 align="center">Connect With Me</h2>
 
-<br/>
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/nazanin-fereydouni-f-4a6a55306/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  <a href="https://www.linkedin.com/in/nazanin-fereydouni-f-4a6a55306/">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
   </a>
-
-  <a href="mailto:nazaninfereydounif@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
+  &nbsp;
+  <a href="mailto:nazaninfereydounif@gmail.com">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
   </a>
 </div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nazanin-fereydouni-f-4a6a55306/">Connect on LinkedIn</a> •
-  <a href="mailto:nazaninfereydounif@gmail.com">Send Email</a>
-</p>
-
-<br/>
 
 <br/>
 
@@ -120,7 +111,7 @@
 <table align="center">
   <tr><th>Project name</th><th>Project link</th></tr>
   <tr><td align="center">Famous Dollar Auction Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Dollar-Auction-Game">repository</a></td></tr>
-  <tr><td align="center">Comulative Dollar Auction Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Cumulative-Dollar-Auction-Game">repository</a></td></tr>
+  <tr><td align="center">Cumulative Dollar Auction Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Cumulative-Dollar-Auction-Game">repository</a></td></tr>
   <tr><td align="center">IOWA Gambling Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/IOWA-Gambling-Game">repository</a></td></tr>
 </table>
 
