@@ -61,30 +61,30 @@
 
 <h4 align="center">Office & Research Tools</h4>
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Microsoft_Office_2019_-_2024_logo.svg" height="30" alt="microsoft office logo" />&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Microsoft_Office_Word_%282019%E2%80%932025%29.svg" height="30" alt="word logo" />&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" height="30" alt="excel logo" />&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Microsoft_Office_PowerPoint_%282019%E2%80%932025%29.svg" height="30" alt="powerpoint logo" />&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Microsoft_Office_OneNote_%282019%E2%80%932025%29.svg" height="30" alt="onenote logo" />&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Microsoft_Office_Outlook_%282018%E2%80%932024%29.svg" height="30" alt="outlook logo" />&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Microsoft_Office_Access_%282019-2025%29.svg" height="30" alt="access logo" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spss/spss-original.svg" height="30" alt="spss logo" />&nbsp;&nbsp;
-  <img src="https://github.com/psychopy.png?size=60" height="30" alt="psychopy logo" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Microsoft_Office_2019_-_2024_logo.svg" height="30" alt="microsoft office logo" title="Microsoft Office" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Microsoft_Office_Word_%282019%E2%80%932025%29.svg" height="30" alt="word logo" title="Microsoft Word" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" height="30" alt="excel logo" title="Microsoft Excel" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Microsoft_Office_PowerPoint_%282019%E2%80%932025%29.svg" height="30" alt="powerpoint logo" title="Microsoft PowerPoint" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Microsoft_Office_OneNote_%282019%E2%80%932025%29.svg" height="30" alt="onenote logo" title="Microsoft OneNote" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Microsoft_Office_Outlook_%282018%E2%80%932024%29.svg" height="30" alt="outlook logo" title="Microsoft Outlook" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Microsoft_Office_Access_%282019-2025%29.svg" height="30" alt="access logo" title="Microsoft Access" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spss/spss-original.svg" height="30" alt="spss logo" title="SPSS" />&nbsp;&nbsp;
+  <img src="https://github.com/psychopy.png?size=60" height="30" alt="psychopy logo" title="PsychoPy" />
 </p>
 
 <h4 align="center">Programming & Tools</h4>
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo" title="VS Code" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo" title="NumPy" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas logo" title="Pandas" />
 </p>
 
 <h4 align="center">Data Visualization</h4>
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="30" alt="Matplotlib logo" />&nbsp;&nbsp;
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="30" alt="seaborn logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="30" alt="Matplotlib logo" title="Matplotlib" />&nbsp;&nbsp;
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="30" alt="seaborn logo" title="Seaborn" />
 </p>
   
 <br/>
