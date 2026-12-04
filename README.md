@@ -105,39 +105,30 @@
 
 ###
 
+<h3 align="center">Dollar Auction Game 💰🔨🎮</h3>
 <table align="center">
-  <tr>
-    <td valign="top">
-      <h2 align="center">Projects💻</h2>
-      <table>
-        <tr><th>Project name</th><th>Project link</th></tr>
-        <tr><td>Speech To Text</td><td><a href="https://github.com/NazaninFereydouniF/Speech_To_Text">repository</a></td></tr>
-        <tr><td>Industrial Robot</td><td><a href="https://github.com/NazaninFereydouniF/Industrial-Robot">repository</a></td></tr>
-        <tr><td>Screen Recorder</td><td><a href="https://github.com/NazaninFereydouniF/Screen-Recorder-Persian-Format-">repository</a></td></tr>
-        <tr><td>Bank Account</td><td><a href="https://github.com/NazaninFereydouniF/Bank-Account">repository</a></td></tr>
-        <tr><td>ToDo List</td><td><a href="https://github.com/NazaninFereydouniF/ToDo-List">repository</a></td></tr>
-      </table>
-    </td>
+  <tr><th>Project name</th><th>Project link</th></tr>
+  <tr><td align="center">Famous Dollar Auction Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Dollar-Auction-Game">repository</a></td></tr>
+  <tr><td align="center">Comulative Dollar Auction Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Cumulative-Dollar-Auction-Game">repository</a></td></tr>
+  <tr><td align="center">IOWA Gambling Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/IOWA-Gambling-Game">repository</a></td></tr>
+</table>
 
-<td valign="top">
-  <h2 align="center">Game Projects🎮</h2>
-      <table>
-        <tr><th>Game Project name</th><th>Project link</th></tr>
-        <tr><td>Tic Tac Toe Game</td><td><a href="https://github.com/NazaninFereydouniF/Tic-Tac-Toe-Game">repository</a></td></tr>
-        <tr><td>Black Jack Game</td><td><a href="https://github.com/NazaninFereydouniF/Black-Jack-Game">repository</a></td></tr>
-        <tr><td>Chess Game</td><td><a href="https://github.com/NazaninFereydouniF/Chess-Game">repository</a></td></tr>
-        <tr><td>Rock Paper Scissor Game</td><td><a href="https://github.com/NazaninFereydouniF/Rock-Paper-Scissor-Game">repository</a></td></tr>
-        <tr><td>Numbers Games</td><td><a href="https://github.com/NazaninFereydouniF/Numbers-Game">repository</a></td></tr>
-      </table>
-    </td>
-    <td valign="top">
-      <h2 align="center">Dollar Auction Game 💰🔨🎮</h2>
-      <table>
-        <tr><th>Project name</th><th>Project link</th></tr>
-        <tr><td>Famous $Auction Game</td><td><a href="https://github.com/NazaninFereydouniF/Dollar-Auction-Game">repository</a></td></tr>
-        <tr><td>Comulative $Auction Game</td><td><a href="https://github.com/NazaninFereydouniF/Cumulative-Dollar-Auction-Game">repository</a></td></tr>
-        <tr><td>IOWA Gambling Game</td><td><a href="https://github.com/NazaninFereydouniF/IOWA-Gambling-Game">repository</a></td></tr>
-      </table>
-    </td>
-  </tr>
+<h3 align="center">Game Projects🎮</h3>
+<table align="center">
+  <tr><th>Game Project name</th><th>Project link</th></tr>
+  <tr><td align="center">Tic Tac Toe Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Tic-Tac-Toe-Game">repository</a></td></tr>
+  <tr><td align="center">Black Jack Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Black-Jack-Game">repository</a></td></tr>
+  <tr><td align="center">Chess Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Chess-Game">repository</a></td></tr>
+  <tr><td align="center">Rock Paper Scissor Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Rock-Paper-Scissor-Game">repository</a></td></tr>
+  <tr><td align="center">Numbers Games</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Numbers-Game">repository</a></td></tr>
+</table>
+
+<h3 align="center">Projects💻</h3>
+<table align="center">
+  <tr><th>Project name</th><th>Project link</th></tr>
+  <tr><td align="center">Speech To Text</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Speech_To_Text">repository</a></td></tr>
+  <tr><td align="center">Industrial Robot</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Industrial-Robot">repository</a></td></tr>
+  <tr><td align="center">Screen Recorder</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Screen-Recorder-Persian-Format-">repository</a></td></tr>
+  <tr><td align="center">Bank Account</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Bank-Account">repository</a></td></tr>
+  <tr><td align="center">ToDo List</td><td align="center"><a href="https://github.com/NazaninFereydouniF/ToDo-List">repository</a></td></tr>
 </table>
