@@ -47,15 +47,6 @@
     width="600" />
 </p>
 
-<h2 align="center">🧬 About Me</h2>
-
-<p align="center">
-  🔭 Currently working on: Modeling human decision-making with Dollar Auction <br/>
-  🌱 Currently learning: Machine Learning Models for cognitive modeling<br/>
-  🧠 Research interest: Bridging Neuroscience, Game Theory and AI (ML) <br/>
-  📫 How to reach me: <a href="mailto:nazaninfereydounif@gmail.com">nazaninfereydounif@gmail.com</a>
-</p>
-
 <h2 align="center">🛠️ Skills</h2>
 
 <h4 align="center">Office & Research Tools</h4>
