@@ -120,8 +120,6 @@
 
 <h2 align="center">💼 My Projects Portfolio</h2>
 
-<br/>
-
 <h3 align="center">🧠 Decision-Making & Dollar Auction Research 💰🔨🎮</h3>
 <table align="center">
   <tr><th>Project name</th><th>Project link</th></tr>
