@@ -57,6 +57,17 @@
 
 <br/>
 
+<h2 align="center">🧬 About Me</h2>
+
+<p align="center">
+  🔭 Currently working on: Modeling human decision-making with Dollar Auction <br/>
+  🌱 Currently learning: Machine Learning Models for cognitive modeling<br/>
+  🧠 Research interest: Bridging Neuroscience, Game Theory and AI (ML) <br/>
+  📫 How to reach me: <a href="mailto:nazaninfereydounif@gmail.com">nazaninfereydounif@gmail.com</a>
+</p>
+
+<br/>
+
 <h2 align="center">🛠️ Skills</h2>
 
 <h4 align="center">Office & Research Tools</h4>
@@ -87,6 +98,10 @@
   <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="30" alt="seaborn logo" title="Seaborn" />
 </p>
   
+<br/>
+
+<p align="center"><em>"The real revolution is the evolution of consciousness."</em> 🧠</p>
+
 <br/>
 
 <h2 align="center">Connect With Me</h2>
@@ -134,3 +149,12 @@
   <tr><td align="center">Bank Account</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Bank-Account">repository</a></td></tr>
   <tr><td align="center">ToDo List</td><td align="center"><a href="https://github.com/NazaninFereydouniF/ToDo-List">repository</a></td></tr>
 </table>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NazaninFereydouniF&show_icons=true&theme=default" alt="GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NazaninFereydouniF&layout=compact" alt="Top Languages" />
+</p>
