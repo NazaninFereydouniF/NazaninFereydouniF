@@ -4,11 +4,7 @@
   🧮 Exploring human decision-making through Game Theory 🎮 to bridge human intelligence with AI & Machine Learning models 🤖
 </p>
 
-<br/>
-
 <h2 align="center">My Interest</h2>
-
-<br/>
 
 <div align="center">
   <table>
@@ -43,19 +39,13 @@
   </table>
 </div>
 
-<br/>
-
 <h2 align="center"> Interconnection of AI & Human Decision-Making </h2>
-
-<br/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/NazaninFereydouniF/NazaninFereydouniF/main/Gemini_Generated_Image_r6w7phr6w7phr6w71.jpg"
        alt="Mind map showing the interconnection of AI and human decision-making: on the left, AI systems with branches for Artificial Intelligence, Machine Learning, Deep Learning, and Reinforcement Learning; on the right, human decision-making systems with branches for cognitive processes, experience and intuitive grasp, ethical and value frameworks, and strategic direction and motivation; linked by human learning & AI adaptation and shared goal definition & iteration."
     width="600" />
 </p>
-
-<br/>
 
 <h2 align="center">🧬 About Me</h2>
 
@@ -65,8 +55,6 @@
   🧠 Research interest: Bridging Neuroscience, Game Theory and AI (ML) <br/>
   📫 How to reach me: <a href="mailto:nazaninfereydounif@gmail.com">nazaninfereydounif@gmail.com</a>
 </p>
-
-<br/>
 
 <h2 align="center">🛠️ Skills</h2>
 
