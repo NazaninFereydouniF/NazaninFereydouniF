@@ -1,11 +1,15 @@
 <h1 align="center">Welcome to my GitHub page👩🏻‍💻</h1>
 <p align="center">♾️👧🏻💻🎮🧮♾️</p>
+<p align="center">
+  🎓 MSc in Cognitive Science | 🧠 Specialized in Neuroscience<br/>
+  Exploring human decision-making through Game Theory 🎮 to bridge human intelligence with AI & Machine Learning models 🤖
+</p>
 
-###
+<br/>
 
 <h2 align="center">My Interest</h2>
 
-###
+<br/>
 
 <div align="center">
   <table>
@@ -39,53 +43,55 @@
     </tr>
   </table>
 </div>
-  
-</div>
 
-###
+<br/>
 
 <h2 align="center"> Interconnection of AI & Human Decision-Making </h2>
 
-###
+<br/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/NazaninFereydouniF/NazaninFereydouniF/main/Gemini_Generated_Image_r6w7phr6w7phr6w71.jpg"
        alt="Mind map showing the interconnection of AI and human decision-making: on the left, AI systems with branches for Artificial Intelligence, Machine Learning, Deep Learning, and Reinforcement Learning; on the right, human decision-making systems with branches for cognitive processes, experience and intuitive grasp, ethical and value frameworks, and strategic direction and motivation; linked by human learning & AI adaptation and shared goal definition & iteration."/>
 </p>
 
-###
+<br/>
 
-<h2 align="center">Skill</h2>
+<h2 align="center">🛠️ Skills</h2>
 
-###
+<h4 align="center">Office & Research Tools</h4>
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Microsoft_Office_2019_-_2024_logo.svg" height="30" alt="microsoft office logo" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Microsoft_Office_Word_%282019%E2%80%932025%29.svg" height="30" alt="word logo" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" height="30" alt="excel logo" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Microsoft_Office_PowerPoint_%282019%E2%80%932025%29.svg" height="30" alt="powerpoint logo" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Microsoft_Office_OneNote_%282019%E2%80%932025%29.svg" height="30" alt="onenote logo" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Microsoft_Office_Outlook_%282018%E2%80%932024%29.svg" height="30" alt="outlook logo" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Microsoft_Office_Access_%282019-2025%29.svg" height="30" alt="access logo" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spss/spss-original.svg" height="30" alt="spss logo" />&nbsp;&nbsp;
+  <img src="https://github.com/psychopy.png?size=60" height="30" alt="psychopy logo" />
+</p>
 
-<div align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Microsoft_Office_2019_-_2024_logo.svg" height="30" alt="microsoft office logo"  />&nbsp;&nbsp;
-      <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Microsoft_Office_Word_%282019%E2%80%932025%29.svg" height="30" alt="word logo"  />&nbsp;&nbsp;
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" height="30" alt="excel logo"  />&nbsp;&nbsp;
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Microsoft_Office_PowerPoint_%282019%E2%80%932025%29.svg" height="30" alt="powerpoint logo"  />&nbsp;&nbsp;
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Microsoft_Office_OneNote_%282019%E2%80%932025%29.svg" height="30" alt="onenote logo"  />&nbsp;&nbsp;
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Microsoft_Office_Outlook_%282018%E2%80%932024%29.svg" height="30" alt="outlook logo"  />&nbsp;&nbsp;
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Microsoft_Office_Access_%282019-2025%29.svg" height="30" alt="access logo"  />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spss/spss-original.svg" height="30" alt="spss logo"  />&nbsp;&nbsp;
-  <img src="https://github.com/psychopy.png?size=60" height="30" alt="psychopy logo" style="border-radius:50%;"  />&nbsp;&nbsp;
+<h4 align="center">Programming & Tools</h4>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas logo" />
+</p>
+
+<h4 align="center">Data Visualization</h4>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="30" alt="Matplotlib logo" />&nbsp;&nbsp;
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="30" alt="seaborn logo" />
+</p>
   
-  <br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo"  />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas logo"  />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="30" alt="Matplotlib logo"  />&nbsp;&nbsp;
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="30" alt="seaborn logo" style="background:#fff; border-radius:6px; padding:2px;"  />&nbsp;&nbsp;
+<br/>
 
-</div>
-  
-###
+<h2 align="center">Connect With Me</h2>
 
-<h2 align="center">Ways of communication</h2>
-
-###
+<br/>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/nazanin-fereydouni-f-4a6a55306/" target="_blank">
@@ -97,13 +103,18 @@
   </a>
 </div>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/nazanin-fereydouni-f-4a6a55306/">Connect on LinkedIn</a> •
+  <a href="mailto:nazaninfereydounif@gmail.com">Send Email</a>
+</p>
+
 <br/>
 
-###
+<br/>
 
 <h2 align="center">💼 My Projects Portfolio</h2>
 
-###
+<br/>
 
 <h3 align="center">🧠 Decision-Making & Dollar Auction Research 💰🔨🎮</h3>
 <table align="center">
