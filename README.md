@@ -16,23 +16,22 @@
         <br />
         <sub><strong>Neuroscience</strong></sub>
       </td>
-
-  <td align="center">
+      <td align="center">
         <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f528.png" height="30" alt="Auction hammer" />
         <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4b0.png" height="30" alt="Money" />
         <br />
         <sub><strong>Dollar Auction Game</strong></sub>
       </td>
-
-  <td align="center">
+    </tr>
+    <tr>
+      <td align="center">
         <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4bb.png" height="30" alt="Computer" />
         <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3ae.png" height="30" alt="Game controller" />
         <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f9e9.png" height="30" alt="Puzzle piece" />
         <br />
         <sub><strong>Cognitive Games</strong></sub>
       </td>
-
-  <td align="center">
+      <td align="center">
         <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f916.png" height="30" alt="AI robot" />
         <br />
         <sub><strong>Artificial Intelligence &amp; Machine Learning</strong></sub>
@@ -40,7 +39,6 @@
     </tr>
   </table>
 </div>
-
   
 </div>
 
