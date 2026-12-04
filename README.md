@@ -153,8 +153,8 @@
       <h2 align="center">Dollar Auction Game 💰🔨🎮</h2>
       <table>
         <tr><th>Project name</th><th>Project link</th></tr>
-        <tr><td>Famous Game</td><td><a href="https://github.com/NazaninFereydouniF/Dollar-Auction-Game">repository</a></td></tr>
-        <tr><td>Comulative Game</td><td><a href="https://github.com/NazaninFereydouniF/Cumulative-Dollar-Auction-Game">repository</a></td></tr>
+        <tr><td>Famous $Auction Game</td><td><a href="https://github.com/NazaninFereydouniF/Dollar-Auction-Game">repository</a></td></tr>
+        <tr><td>Comulative $Auction Game</td><td><a href="https://github.com/NazaninFereydouniF/Cumulative-Dollar-Auction-Game">repository</a></td></tr>
         <tr><td>IOWA Gambling Game</td><td><a href="https://github.com/NazaninFereydouniF/IOWA-Gambling-Game">repository</a></td></tr>
       </table>
     </td>
