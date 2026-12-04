@@ -101,11 +101,11 @@
 
 ###
 
-<h2 align="center">Projects</h2>
+<h2 align="center">💼 My Projects Portfolio</h2>
 
 ###
 
-<h3 align="center">Dollar Auction Game 💰🔨🎮</h3>
+<h3 align="center">🧠 Decision-Making & Dollar Auction Research 💰🔨🎮</h3>
 <table align="center">
   <tr><th>Project name</th><th>Project link</th></tr>
   <tr><td align="center">Famous Dollar Auction Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Dollar-Auction-Game">repository</a></td></tr>
@@ -113,7 +113,7 @@
   <tr><td align="center">IOWA Gambling Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/IOWA-Gambling-Game">repository</a></td></tr>
 </table>
 
-<h3 align="center">Game Projects🎮</h3>
+<h3 align="center">🎮 Fun & Cognitive Games 🎮</h3>
 <table align="center">
   <tr><th>Game Project name</th><th>Project link</th></tr>
   <tr><td align="center">Tic Tac Toe Game</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Tic-Tac-Toe-Game">repository</a></td></tr>
@@ -123,7 +123,7 @@
   <tr><td align="center">Numbers Games</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Numbers-Game">repository</a></td></tr>
 </table>
 
-<h3 align="center">Projects💻</h3>
+<h3 align="center">🐍 Practical Python Projects 💻</h3>
 <table align="center">
   <tr><th>Project name</th><th>Project link</th></tr>
   <tr><td align="center">Speech To Text</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Speech_To_Text">repository</a></td></tr>
