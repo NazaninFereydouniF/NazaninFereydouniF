@@ -147,12 +147,3 @@
   <tr><td align="center">Bank Account</td><td align="center"><a href="https://github.com/NazaninFereydouniF/Bank-Account">repository</a></td></tr>
   <tr><td align="center">ToDo List</td><td align="center"><a href="https://github.com/NazaninFereydouniF/ToDo-List">repository</a></td></tr>
 </table>
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NazaninFereydouniF&show_icons=true&theme=default" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NazaninFereydouniF&layout=compact" alt="Top Languages" />
-</p>
